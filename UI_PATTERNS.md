@@ -56,3 +56,12 @@ Este patrón mantiene la jerarquía visual alineada con los encabezados semánti
 - Bajo `prefers-reduced-motion: reduce`, conserva la señal de estado sin interpolación.
 
 Este patrón se aplica a `.button`, `.brand-card` y `.product-card` en `styles.css`.
+
+## Movimiento ambiental bajo interacción
+
+- Mantén las texturas ornamentales estáticas mientras la persona solo lee o desplaza la página.
+- Activa su movimiento al pasar el puntero o llevar el foco a la tarjeta, donde la animación responde a una acción concreta.
+- Detén el movimiento si la pestaña queda oculta y conserva el comportamiento de `prefers-reduced-motion`.
+- Revisa que el contraste del texto siga siendo suficiente durante el estado activo.
+
+Este patrón limita las animaciones ambientales de las tarjetas en `styles.css` sin cambiar su contenido ni destino.
