@@ -547,3 +547,24 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   font: 500 clamp(32px, 4.5vw, 54px)/.96 var(--display);
   letter-spacing: -.06em;
 }
+
+
+/* Feedback táctil al presionar: respuesta visible desde pointer-down. */
+.button:active {
+  transform: scale(.97);
+  transition-duration: 100ms;
+  transition-timing-function: ease-out;
+}
+.brand-card:active,
+.product-card:active {
+  transform: scale(.99);
+  transition-duration: 100ms;
+  transition-timing-function: ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .button:active,
+  .brand-card:active,
+  .product-card:active {
+    transition: none !important;
+  }
+}
