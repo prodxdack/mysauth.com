@@ -25,5 +25,6 @@ Este patrón se aplica a las tarjetas de marca de `index.html` y sus estilos est
 - Usa H2 para secciones principales y el nivel siguiente para títulos dentro de cada sección.
 - Mantén el estilo con clases de presentación, sin cambiar el nivel semántico para conseguir un tamaño visual.
 - Verifica el árbol de accesibilidad después de mover encabezados entre elementos ocultos y visibles.
+- Si un enlace que envuelve una tarjeta aplana el encabezado, usa un contenedor semántico y un enlace superpuesto para conservar el área de clic; comprueba el foco visible y el árbol accesible.
 
 Este patrón organiza la portada de `index.html` sin alterar el diseño de marcas o productos.
