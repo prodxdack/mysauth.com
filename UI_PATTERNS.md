@@ -38,3 +38,12 @@ Este patrón organiza la portada de `index.html` sin alterar el diseño de marca
 - Comprueba que el título siga apareciendo como encabezado y que el destino del enlace no cambie.
 
 Este patrón mantiene `PENT4 Daw` como H3 y hace clicable su tarjeta completa sin que el enlace absorba el encabezado.
+
+
+## Títulos de sección
+
+- Reserva `eyebrow` para etiquetas y metadatos breves.
+- Da a los H1 y H2 principales una escala tipográfica visible acorde con su jerarquía, usando las fuentes y colores ya presentes en la interfaz.
+- Comprueba la línea completa en móvil para evitar que un título se parta de forma involuntaria.
+
+Este patrón mantiene la jerarquía visual alineada con los encabezados semánticos de portada.
