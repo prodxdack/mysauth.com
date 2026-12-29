@@ -506,16 +506,14 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   text-transform: uppercase;
   transition: color .25s ease;
 }
-.brand-card .card-action::after {
-  content: "↗";
+.brand-card .card-action .ph {
   font-size: 14px;
-  line-height: 1;
   transition: transform .25s ease;
 }
 .brand-card:hover .card-action,
 .brand-card:focus-visible .card-action { color: var(--paper); }
-.brand-card:hover .card-action::after,
-.brand-card:focus-visible .card-action::after { transform: translate(2px, -2px); }
+.brand-card:hover .card-action .ph,
+.brand-card:focus-visible .card-action .ph { transform: translate(2px, -2px); }
 
 @media (max-width: 560px) {
   .brand-card .card-action { font-size: 9px; }
@@ -523,5 +521,5 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
 
 @media (prefers-reduced-motion: reduce) {
   .brand-card .card-action,
-  .brand-card .card-action::after { transition: none; }
+  .brand-card .card-action .ph { transition: none; }
 }
