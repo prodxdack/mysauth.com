@@ -493,6 +493,7 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   outline-offset: 4px;
 }
 
+
 .brand-card .card-action {
   position: relative;
   z-index: 3;
@@ -525,5 +526,3 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   .brand-card .card-action,
   .brand-card .card-action::after { transition: none; }
 }
-
-
