@@ -601,3 +601,21 @@ html.page-hidden .product-card p::before {
     transition: none !important;
   }
 }
+
+/* The viewport observer previously starts these loops; let direct interaction decide. */
+html.js-motion .brand-card.is-in-view::before,
+html.js-motion .brand-card.is-in-view .card-label::before,
+html.js-motion .product-card.is-in-view::before,
+html.js-motion .product-card.is-in-view p::before {
+  animation-play-state: paused;
+}
+html.js-motion .brand-card.is-in-view:hover::before,
+html.js-motion .brand-card.is-in-view:focus-within::before,
+html.js-motion .brand-card.is-in-view:hover .card-label::before,
+html.js-motion .brand-card.is-in-view:focus-within .card-label::before,
+html.js-motion .product-card.is-in-view:hover::before,
+html.js-motion .product-card.is-in-view:focus-within::before,
+html.js-motion .product-card.is-in-view:hover p::before,
+html.js-motion .product-card.is-in-view:focus-within p::before {
+  animation-play-state: running;
+}
