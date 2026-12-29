@@ -10,6 +10,7 @@
 
 Este patrón está aplicado en styles.css y se debe conservar en futuras mejoras del sitio MysAuth.com.
 
+
 ## Acciones de tarjeta con destino claro
 
 - Cuando toda una tarjeta es un enlace, deja una acción breve y visible dentro de la tarjeta para explicar el destino.
@@ -18,5 +19,3 @@ Este patrón está aplicado en styles.css y se debe conservar en futuras mejoras
 - En hover y foco, cambia el contraste de la acción con un movimiento corto; bajo movimiento reducido, elimina esa transición.
 
 Este patrón se aplica a las tarjetas de marca de `index.html` y sus estilos están en `styles.css`.
-
-
