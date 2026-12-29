@@ -47,3 +47,12 @@ Este patrón mantiene `PENT4 Daw` como H3 y hace clicable su tarjeta completa si
 - Comprueba la línea completa en móvil para evitar que un título se parta de forma involuntaria.
 
 Este patrón mantiene la jerarquía visual alineada con los encabezados semánticos de portada.
+
+
+## Respuesta al presionar
+
+- Da a botones y tarjetas enlazadas una señal visual breve al iniciar la pulsación, para que la interfaz responda antes de soltar.
+- Mantén la escala pequeña y la transición corta para que el contenido siga legible y la acción no parezca un cambio de estado permanente.
+- Bajo `prefers-reduced-motion: reduce`, conserva la señal de estado sin interpolación.
+
+Este patrón se aplica a `.button`, `.brand-card` y `.product-card` en `styles.css`.
