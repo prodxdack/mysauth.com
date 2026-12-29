@@ -28,3 +28,12 @@ Este patrón se aplica a las tarjetas de marca de `index.html` y sus estilos est
 - Si un enlace que envuelve una tarjeta aplana el encabezado, usa un contenedor semántico y un enlace superpuesto para conservar el área de clic; comprueba el foco visible y el árbol accesible.
 
 Este patrón organiza la portada de `index.html` sin alterar el diseño de marcas o productos.
+
+
+## Enlace superpuesto para una tarjeta de producto
+
+- Si la tarjeta completa es una acción, conserva el artículo y coloca un enlace con nombre accesible como elemento hermano del título.
+- El enlace superpuesto cubre el área de la tarjeta y mantiene un foco visible dentro del borde.
+- Comprueba que el título siga apareciendo como encabezado y que el destino del enlace no cambie.
+
+Este patrón mantiene `PENT4 Daw` como H3 y hace clicable su tarjeta completa sin que el enlace absorba el encabezado.
