@@ -523,3 +523,11 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   .brand-card .card-action,
   .brand-card .card-action .ph { transition: none; }
 }
+
+.brand-card .brand-card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+}
+.brand-card .brand-card-link:focus-visible { outline-offset: -5px; }
