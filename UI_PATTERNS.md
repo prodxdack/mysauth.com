@@ -10,7 +10,6 @@
 
 Este patrón está aplicado en styles.css y se debe conservar en futuras mejoras del sitio MysAuth.com.
 
-
 ## Acciones de tarjeta con destino claro
 
 - Cuando toda una tarjeta es un enlace, deja una acción breve y visible dentro de la tarjeta para explicar el destino.
