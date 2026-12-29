@@ -531,3 +531,11 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   border-radius: inherit;
 }
 .brand-card .brand-card-link:focus-visible { outline-offset: -5px; }
+
+.product-card .product-card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+}
+.product-card .product-card-link:focus-visible { outline-offset: -5px; }
