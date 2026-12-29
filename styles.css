@@ -570,3 +570,52 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
     transition: none !important;
   }
 }
+
+/* Mantén las texturas decorativas quietas hasta que una tarjeta reciba interacción. */
+body::after,
+.brand-card::before,
+.brand-card .card-label::before,
+.product-card::before,
+.product-card p::before {
+  animation-play-state: paused;
+}
+.brand-card:hover::before,
+.brand-card:focus-within::before,
+.brand-card:hover .card-label::before,
+.brand-card:focus-within .card-label::before,
+.product-card:hover::before,
+.product-card:focus-within::before,
+.product-card:hover p::before,
+.product-card:focus-within p::before {
+  animation-play-state: running;
+}
+html.page-hidden body::after,
+html.page-hidden .brand-card::before,
+html.page-hidden .brand-card .card-label::before,
+html.page-hidden .product-card::before,
+html.page-hidden .product-card p::before {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-card {
+    transition: none !important;
+  }
+}
+
+/* The viewport observer previously starts these loops; let direct interaction decide. */
+html.js-motion .brand-card.is-in-view::before,
+html.js-motion .brand-card.is-in-view .card-label::before,
+html.js-motion .product-card.is-in-view::before,
+html.js-motion .product-card.is-in-view p::before {
+  animation-play-state: paused;
+}
+html.js-motion .brand-card.is-in-view:hover::before,
+html.js-motion .brand-card.is-in-view:focus-within::before,
+html.js-motion .brand-card.is-in-view:hover .card-label::before,
+html.js-motion .brand-card.is-in-view:focus-within .card-label::before,
+html.js-motion .product-card.is-in-view:hover::before,
+html.js-motion .product-card.is-in-view:focus-within::before,
+html.js-motion .product-card.is-in-view:hover p::before,
+html.js-motion .product-card.is-in-view:focus-within p::before {
+  animation-play-state: running;
+}
