@@ -33,6 +33,7 @@ Este patrón organiza la portada de `index.html` sin alterar el diseño de marca
 ## Enlace superpuesto para una tarjeta de producto
 
 - Si la tarjeta completa es una acción, conserva el artículo y coloca un enlace con nombre accesible como elemento hermano del título.
+- Añade una acción visible y específica para que la zona clicable se entienda sin depender del hover.
 - El enlace superpuesto cubre el área de la tarjeta y mantiene un foco visible dentro del borde.
 - Comprueba que el título siga apareciendo como encabezado y que el destino del enlace no cambie.
 
