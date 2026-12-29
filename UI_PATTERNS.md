@@ -10,3 +10,13 @@
 
 Este patrón está aplicado en styles.css y se debe conservar en futuras mejoras del sitio MysAuth.com.
 
+## Acciones de tarjeta con destino claro
+
+- Cuando toda una tarjeta es un enlace, deja una acción breve y visible dentro de la tarjeta para explicar el destino.
+- Usa un verbo concreto que coincida con el enlace existente; evita completar el espacio con afirmaciones de producto que no estén verificadas.
+- Mantén la flecha decorativa fuera del nombre accesible y conserva un foco visible en el enlace completo.
+- En hover y foco, cambia el contraste de la acción con un movimiento corto; bajo movimiento reducido, elimina esa transición.
+
+Este patrón se aplica a las tarjetas de marca de `index.html` y sus estilos están en `styles.css`.
+
+
