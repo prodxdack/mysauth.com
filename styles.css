@@ -493,3 +493,37 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
   outline-offset: 4px;
 }
 
+.brand-card .card-action {
+  position: relative;
+  z-index: 3;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--soft);
+  font: 500 10px var(--mono);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  transition: color .25s ease;
+}
+.brand-card .card-action::after {
+  content: "↗";
+  font-size: 14px;
+  line-height: 1;
+  transition: transform .25s ease;
+}
+.brand-card:hover .card-action,
+.brand-card:focus-visible .card-action { color: var(--paper); }
+.brand-card:hover .card-action::after,
+.brand-card:focus-visible .card-action::after { transform: translate(2px, -2px); }
+
+@media (max-width: 560px) {
+  .brand-card .card-action { font-size: 9px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-card .card-action,
+  .brand-card .card-action::after { transition: none; }
+}
+
+
