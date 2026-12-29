@@ -18,3 +18,11 @@ Este patrón está aplicado en styles.css y se debe conservar en futuras mejoras
 - En hover y foco, cambia el contraste de la acción con un movimiento corto; bajo movimiento reducido, elimina esa transición.
 
 Este patrón se aplica a las tarjetas de marca de `index.html` y sus estilos están en `styles.css`.
+## Jerarquía semántica de encabezados
+
+- El contenido visible de la página debe proporcionar su H1; no dependas de una sección oculta para nombrar la portada.
+- Usa H2 para secciones principales y el nivel siguiente para títulos dentro de cada sección.
+- Mantén el estilo con clases de presentación, sin cambiar el nivel semántico para conseguir un tamaño visual.
+- Verifica el árbol de accesibilidad después de mover encabezados entre elementos ocultos y visibles.
+
+Este patrón organiza la portada de `index.html` sin alterar el diseño de marcas o productos.
