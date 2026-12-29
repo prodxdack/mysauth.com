@@ -552,12 +552,14 @@ html.page-hidden .product-card::before, html.page-hidden .product-card p::before
 /* Feedback táctil al presionar: respuesta visible desde pointer-down. */
 .button:active {
   transform: scale(.97);
+  transition-delay: 0s;
   transition-duration: 100ms;
   transition-timing-function: ease-out;
 }
 .brand-card:active,
 .product-card:active {
   transform: scale(.99);
+  transition-delay: 0s;
   transition-duration: 100ms;
   transition-timing-function: ease-out;
 }
