@@ -619,3 +619,19 @@ html.js-motion .product-card.is-in-view:hover p::before,
 html.js-motion .product-card.is-in-view:focus-within p::before {
   animation-play-state: running;
 }
+
+.section-summary {
+  max-width: 620px;
+  margin: 16px auto 0;
+  color: var(--soft);
+  font: 400 14px/1.65 var(--body);
+  text-wrap: pretty;
+}
+@media (max-width: 560px) {
+  .section-summary {
+    max-width: 34ch;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+}
