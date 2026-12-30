@@ -65,3 +65,11 @@ Este patrón se aplica a `.button`, `.brand-card` y `.product-card` en `styles.c
 - Revisa que el contraste del texto siga siendo suficiente durante el estado activo.
 
 Este patrón limita las animaciones ambientales de las tarjetas en `styles.css` sin cambiar su contenido ni destino.
+
+## Posicionamiento visible
+
+- Coloca junto al H1 principal una frase de contexto que ya exista en el contenido editorial del sitio.
+- Mantén el texto secundario más estrecho y con más interlineado que el título para que se lea como apoyo.
+- En móvil, limita el ancho por caracteres y comprueba que la frase fluya en líneas naturales.
+
+Este patrón hace visible el posicionamiento de MysAuth sin reactivar secciones ocultas ni añadir afirmaciones nuevas.
